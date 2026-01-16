@@ -1,0 +1,40 @@
+Module:Module is a collection of files,variable and many more
+
+  
+   using of module we can reduce our code.
+
+   thare are 3 type of modules:
+
+
+   1)built-in module
+   2)user_defined module
+   3)3rd party module
+
+
+   1)built_in module:which is preinstalled with pythod
+
+       e.g random(),math()....
+
+  2)user_defined module:which is define  by user as per need.
+
+
+
+  3) .....3rd party module:
+
+    numpy,pandas 
+
+
+2)user-define module:as per the user requirement user can creat module.
+
+file mymodule--useexampale1.py###
+
+-->package:package is a one kind of folder
+   which can  conain classes,method,variable and module..
+
+
+   package in a simple langvuge we can say that package is a coollection of modules.
+
+
+   __init__.py :this is main __init__.py file this is a blank
+
+   file which is indicate any folder or a directory as a package.
